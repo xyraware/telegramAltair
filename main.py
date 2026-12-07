@@ -2,7 +2,10 @@
 from telebot import types
 import time
 import cv2
-from Settings import CONST_bot_token as bot
+import os
+from telebot import TeleBot
+
+bot = TeleBot(os.environ["TELEGRAM_BOT_TOKEN"])
 
 # setting the cascades used for recognition
 face_cascade_db = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")

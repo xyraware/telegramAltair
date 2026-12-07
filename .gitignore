@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.env
+Settings.py
+build/
+dist/
+tmp/photos/
